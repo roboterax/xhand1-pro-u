@@ -32,10 +32,11 @@ SPDX-License-Identifier: MIT
 |  | Dimensions (L × W × H) | 216 × 100 × 66 mm | Fingers shortened to near human-hand size |
 |  | Active degrees of freedom | 16 | Joint modules carried over from XHAND1 Pro; fingertips are linkage-driven (underactuated) |
 |  | Total joints | 20 | Includes linkage-driven joints; thumb has 2 phalanges, the other four fingers 3 each |
-|  | Phalanx length | Fingertip segment ≈ 95 mm; second segment ≈ 30 mm | Sized to fit inside the data-collection glove |
+|  | Finger length | Thumb 77.1 mm; index finger 100.6 mm | From the MCP flexion joint to the fingertip, fingers straight (URDF) |
+|  | Phalanx length (index finger) | Distal ≈ 44.6 mm; middle ≈ 22 mm; proximal 34.5 mm | Joint axis to joint axis (distal: to fingertip), from the URDF; sized to fit inside the data-collection glove |
 | **Motion performance** | Minimum grasp diameter | 14 mm | Same as XHAND1 Pro |
 |  | Maximum grasp diameter | 100 mm | Measured; reduced from 160 mm on XHAND1 Pro |
-|  | Fingertip force | 15 N | Design target; measured with a force gauge in a closed-fist posture. Final value per calibration results |
+|  | Fingertip force | 15 N | Fingers pressing in a closed-fist posture |
 |  | Repeated open/close rate | > 5 Hz | — |
 |  | Repeatability | ± 0.1 mm | Angular accuracy target 0.1° |
 |  | Joint backlash | < ± 0.25 mm (excluding linkage joints)<br>< ± 0.3 mm (linkage joints) | As-shipped values; linkage joints are purely structural and have slightly higher backlash |
@@ -55,7 +56,7 @@ SPDX-License-Identifier: MIT
 | **Certification & quality** | Certification & safety | Configured for research and development use | Overseas certification and safety certification to volume-deployment standards have not been completed |
 |  | Complete-unit testing | Covers DoF, tactile, joint and communication tests | XHAND1 Pro test items plus items specific to this configuration |
 
-> Values are design targets or typical values. Final values are governed by the shipping specification and the complete-unit test report; items not listed can be confirmed on request.
+> The specifications listed in FAQ question 6 are confirmed. Other parameters are governed by the shipping specification; please confirm them with our sales or pre-sales team.
 
 ### XHAND1 Pro-U vs XHAND1 Pro
 
@@ -113,10 +114,11 @@ SPDX-License-Identifier: MIT
 |  | 尺寸（长 × 宽 × 高） | 216 × 100 × 66 mm | 手指缩短至接近人手尺寸 |
 |  | 主动自由度 | 16 | 关节模组沿用 XHAND1 Pro；指尖为连杆欠驱 |
 |  | 关节总数 | 20 | 含连杆欠驱关节；拇指 2 指节、其余四指各 3 指节 |
-|  | 指节尺寸 | 指尖节约 95 mm；第二指节约 30 mm | 适配数据采集手套的佩戴空间 |
+|  | 手指长度 | 拇指 77.1 mm；食指 100.6 mm | 手指伸直时自掌指屈曲关节至指尖（依据 URDF） |
+|  | 指节尺寸（食指） | 远端约 44.6 mm；中节约 22 mm；近端 34.5 mm | 按 URDF 关节轴间距计（远端为关节轴至指尖）；适配数据采集手套的佩戴空间 |
 | **运动性能** | 最小抓握直径 | 14 mm | 与 XHAND1 Pro 一致 |
 |  | 最大抓握直径 | 100 mm | 实测可达；相较 XHAND1 Pro（160 mm）减小 |
-|  | 指尖力 | 15 N | 设计目标值；握拳状态下以测力计法测试，整机实测值以标定结果为准 |
+|  | 指尖力 | 15 N | 手指握拳状态下按压 |
 |  | 重复开合速度 | > 5 Hz | — |
 |  | 重复定位精度 | ± 0.1 mm | 角度精度目标 0.1° |
 |  | 单关节背隙 | < ± 0.25 mm（连杆关节除外）<br>< ± 0.3 mm（连杆关节） | 为出厂状态数值；连杆关节为纯结构件，背隙略大 |
@@ -136,7 +138,7 @@ SPDX-License-Identifier: MIT
 | **认证与质量** | 认证与安规 | 按研究与开发用途配置 | 未按量产部署标准完成海外认证与安规认证 |
 |  | 整机测试 | 覆盖自由度、触觉、关节、通讯等整机测试项 | 在 XHAND1 Pro 测试项基础上补充本构型相关项目 |
 
-> 表中数值为设计目标值或典型值，最终以出货规格书及整机测试报告为准；未列项目可另行沟通确认。
+> FAQ 第 6 题所列规格已确认；其他参数以出货规格书为准，请联系销售或售前确认。
 
 ### XHAND1 Pro-U 与 XHAND1 Pro 构型差异
 
