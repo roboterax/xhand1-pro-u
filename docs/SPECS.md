@@ -5,7 +5,7 @@ SPDX-License-Identifier: MIT
 
 # XHAND1 Pro-U Specifications · 产品规格
 
-[English](#english) · [中文](#中文) · [Web version / 网页版](https://roboterax.github.io/xhand1-pro-u/specs.html) · [← README](../README.md)
+[English](#english) · [中文](#中文) · [Web version / 网页版](https://roboterax.github.io/xhand1-pro-u/specs.html) · [FAQ / 常见问题](FAQ.md) · [← README](../README.md)
 
 ## English
 

@@ -1,0 +1,36 @@
+/* SPDX-FileCopyrightText: Copyright 2026 Beijing Xingdongjiyuan Co. Ltd. */
+/* SPDX-License-Identifier: MIT */
+/* FAQ page (faq.html); builds on style.css and specs.css */
+
+.faq-tools{display:flex;gap:10px;margin:18px 0 12px}
+.faq-search{flex:1}
+.faq-search input{width:100%;font:inherit;font-size:15px;padding:8px 12px;border:1px solid #d1d9e0;border-radius:6px;background:#f6f8fa}
+.faq-search input:focus{outline:2px solid #0969da;outline-offset:-1px;background:#fff}
+.faq-toggle{font:inherit;font-size:14px;padding:6px 14px;border:1px solid #d1d9e0;border-radius:6px;background:#f6f8fa;cursor:pointer;white-space:nowrap}
+.faq-toggle:hover{background:#eff2f5}
+.toc .count{display:inline-block;min-width:18px;margin-left:2px;padding:0 5px;border-radius:999px;background:#eff1f3;color:#59636e;font-size:12px;text-align:center}
+.faq-empty{color:#656d76;font-size:14px}
+
+.faq-cat h2{margin-top:30px}
+details.faq{border:1px solid #d1d9e0;border-radius:6px;margin:0 0 8px;font-size:15px;color:#1f2328}
+details.faq>summary{list-style:none;display:flex;gap:10px;align-items:baseline;padding:11px 14px;max-width:none;font-weight:600;cursor:pointer}
+details.faq>summary::-webkit-details-marker{display:none}
+details.faq>summary::after{content:"+";margin-left:auto;color:#656d76;font-weight:400;font-size:18px;line-height:1}
+details.faq[open]>summary::after{content:"−"}
+details.faq[open]>summary{border-bottom:1px solid #d1d9e0;background:#f6f8fa}
+details.faq>summary:hover{background:#f6f8fa}
+details.faq .qn{flex:none;min-width:22px;color:#656d76;font-weight:400;font-variant-numeric:tabular-nums}
+details.faq .qt{flex:1}
+details.faq .anchor{flex:none;color:#8c959f;font-weight:400;opacity:0;text-decoration:none}
+details.faq>summary:hover .anchor,details.faq .anchor:focus-visible{opacity:1}
+details.faq .answer{padding:12px 16px 4px 46px;line-height:1.65}
+details.faq .answer p:first-of-type{margin-top:0}
+details.faq .answer ul{margin:0 0 14px;padding-left:20px}
+details.faq .answer li{margin:4px 0}
+details.faq:target{border-color:#0969da;box-shadow:0 0 0 1px #0969da}
+
+@media(max-width:700px){
+  .faq-tools{flex-direction:column}
+  details.faq .answer{padding-left:16px}
+  details.faq .anchor{display:none}
+}
