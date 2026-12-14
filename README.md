@@ -35,7 +35,7 @@ Videos: [NVIDIA GR00T 2 research](https://research.nvidia.com/labs/gear/gr00t-2/
 
 XHAND1 Pro-U is a five-finger dexterous hand by RobotEra, derived from the XHAND1 Pro platform and designed for DexUMI-based demonstration collection and policy deployment research.
 
-[Project page](https://roboterax.github.io/xhand1-pro-u/) · [Download URDF V1.2](docs/downloads/XHAND1ProU_urdf_V1.2_MIT_compat.zip) · [MIT License](LICENSE)
+[Project page](https://roboterax.github.io/xhand1-pro-u/) · [Full specifications 规格参数 (EN / 中文)](https://roboterax.github.io/xhand1-pro-u/specs.html) · [Download URDF V1.2](docs/downloads/XHAND1ProU_urdf_V1.2_MIT_compat.zip) · [MIT License](LICENSE)
 
 <img src="docs/assets/hand-back-readme.webp" alt="XHAND1 Pro-U product render — back view" width="320">
 
@@ -50,16 +50,23 @@ XHAND1 Pro-U is a five-finger dexterous hand by RobotEra, derived from the XHAND
 
 ### Specifications
 
-| Item | Value | Status |
+| Item | Value | Notes |
 | --- | --- | --- |
-| Active degrees of freedom | 16 | Hardware configuration |
-| Total joint axes | 20 | Includes 4 coupled joints |
-| Communication | EtherCAT / RS485 | Product specification draft |
-| Tactile coverage | Fingertips, distal finger segments and palm regions | Product specification draft |
+| Active degrees of freedom | 16 | XHAND1 Pro: 21; fingertips are linkage-driven |
+| Total joints | 20 | Includes 4 coupled joints; thumb 2 phalanges, other fingers 3 |
+| Weight | 0.952 kg | Final value subject to measurement |
+| Dimensions (L × W × H) | 216 × 100 × 66 mm | Fingers shortened to near human-hand size |
+| Grasp diameter | 14 – 100 mm | XHAND1 Pro maximum: 160 mm |
+| Fingertip force | 15 N | Design target |
+| Tactile sensing | 3D force; fingertips (incl. nails), third phalanges, palm | Second-phalanx and palm-centre sensors removed |
+| Communication | EtherCAT / RS485 | CAN FD not offered |
+| Supply voltage | DC 24 – 72 V | — |
 
-The 20 joint axes comprise 16 actuated joints and 4 coupled distal finger joints. The coupled joints are not independently actuated.
+The 20 joints comprise 16 actuated joints and 4 coupled distal finger joints. The coupled joints are not independently actuated.
 
-Specifications are from the current product specification draft. Nominal and unverified values are marked above; final specifications should be confirmed against the released hardware revision.
+**[Full specifications and comparison with XHAND1 Pro →](https://roboterax.github.io/xhand1-pro-u/specs.html)** Bilingual (English / 中文), also available as [Markdown](docs/SPECS.md): motion performance, electrical, environment, packaging, configuration differences, and usage limits and safety.
+
+Values are design targets or typical values. Final values are governed by the shipping specification and the complete-unit test report.
 
 ### URDF models
 

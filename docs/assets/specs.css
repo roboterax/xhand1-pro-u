@@ -1,0 +1,84 @@
+/* SPDX-FileCopyrightText: Copyright 2026 Beijing Xingdongjiyuan Co. Ltd. */
+/* SPDX-License-Identifier: MIT */
+/* Bilingual specifications page (specs.html) */
+
+/* Language switching: only the active language is shown. */
+html[data-lang="en"] [lang="zh-CN"],html[data-lang="zh"] [lang="en"]{display:none!important}
+html[data-lang="zh"] body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Segoe UI",Arial,sans-serif}
+
+.lang-switch{display:inline-flex;border:1px solid #d1d9e0;border-radius:6px;overflow:hidden;background:#fff}
+.lang-switch button{font:inherit;font-size:13px;border:0;background:none;padding:5px 12px;cursor:pointer;color:#59636e}
+.lang-switch button+button{border-left:1px solid #d1d9e0}
+.lang-switch button[aria-pressed="true"]{background:#1f2328;color:#fff}
+.lang-switch button:focus-visible{outline:2px solid #0969da;outline-offset:-2px}
+
+.back{font-size:14px;margin-bottom:10px}
+.version{font-size:13px;color:#656d76;margin-top:-6px}
+
+/* Hero: render + key figures */
+.spec-hero{display:grid;grid-template-columns:220px 1fr;gap:24px;align-items:center;margin:20px 0 22px}
+.spec-hero img{width:100%;height:auto}
+.key-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0}
+.key{border:1px solid #d1d9e0;border-radius:6px;padding:12px 14px;background:#f6f8fa}
+.key dt{font-size:12px;color:#656d76;margin-bottom:4px}
+.key dd{margin:0;font-size:20px;font-weight:600;line-height:1.25;font-variant-numeric:tabular-nums}
+
+/* Section nav */
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px;padding:0}
+.toc a{font-size:13px;border:1px solid #d1d9e0;border-radius:999px;padding:4px 12px;color:#1f2328}
+.toc a:hover{background:#f6f8fa;text-decoration:none}
+
+/* Overview */
+.overview{margin:0 0 16px}
+.overview>div{display:grid;grid-template-columns:170px 1fr;gap:16px;padding:11px 0;border-top:1px solid #d1d9e0}
+.overview>div:last-child{border-bottom:1px solid #d1d9e0}
+.overview dt{font-weight:600;font-size:14px}
+.overview dd{margin:0;font-size:15px}
+.overview dd p,.overview dd ul{margin:0}
+.overview dd ul{padding-left:20px}.overview dd li{margin:2px 0}
+
+/* Tables */
+.spec-table,.compare-table{width:100%}
+.spec-table tbody tr:nth-child(2n),.compare-table tbody tr:nth-child(2n){background:none}
+.spec-table tr.group th{background:#f6f8fa;font-weight:600;font-size:13px;letter-spacing:.02em;white-space:normal}
+.spec-table tbody th,.compare-table tbody th{white-space:normal;min-width:130px}
+.spec-table .val{font-weight:600;font-variant-numeric:tabular-nums;min-width:170px}
+.spec-table .status,.compare-table .status{font-size:13px;min-width:200px}
+.compare-table thead th.pro-u{background:#ddf4ff}
+.compare-table td.pro-u{background:#f2faff;font-weight:600;min-width:180px}
+.compare-table td.old{color:#59636e;min-width:150px}
+.delta{display:inline-block;margin-left:4px;padding:0 7px;border-radius:999px;font-size:12px;font-weight:600;line-height:20px;background:#fff8c5;color:#7d4e00;border:1px solid #f0d77a;white-space:nowrap;font-variant-numeric:tabular-nums}
+
+/* Safety */
+.safety{padding-left:24px}.safety li{margin:9px 0}
+.safety strong{margin-right:0}
+html[data-lang="zh"] .safety strong::after{content:"："}
+html[data-lang="en"] .safety strong::after{content:". "}
+.disclaimer{font-size:13px;color:#656d76;border-left:4px solid #d1d9e0;padding:2px 14px;margin-top:20px}
+
+@media(max-width:700px){
+  .spec-hero{grid-template-columns:1fr;gap:14px}
+  .spec-hero img{max-width:200px;margin:0 auto}
+  .key-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .key dd{font-size:17px}
+  .overview>div{grid-template-columns:1fr;gap:4px}
+  .page-header .lang-switch{flex-shrink:0}
+  /* Tables become stacked cards on narrow screens */
+  .spec-table,.compare-table{min-width:0;border:0}
+  .spec-table thead,.compare-table thead{display:none}
+  .spec-table tbody,.spec-table tr,.spec-table th,.spec-table td,
+  .compare-table tbody,.compare-table tr,.compare-table th,.compare-table td{display:block;min-width:0!important;width:auto}
+  .spec-table td,.spec-table th,.compare-table td,.compare-table th{border:0;padding:2px 12px}
+  .spec-table tr,.compare-table tr{border:1px solid #d1d9e0;border-top:0;padding:8px 0}
+  .spec-table tr.group{border-top:1px solid #d1d9e0;margin-top:14px;padding:0;border-radius:6px 6px 0 0}
+  .spec-table tr.group th{padding:7px 12px}
+  .spec-table tbody th[scope=row],.compare-table tbody th{font-weight:600}
+  .spec-table .status{color:#656d76}
+  .compare-table tr{border-top:1px solid #d1d9e0;border-radius:6px;margin-bottom:10px}
+  .compare-table td{display:grid;grid-template-columns:96px 1fr;gap:8px}
+  .compare-table td::before{color:#656d76;font-size:12px;font-weight:400}
+  html[data-lang="en"] .compare-table td::before{content:attr(data-en)}
+  html[data-lang="zh"] .compare-table td::before{content:attr(data-zh)}
+  .compare-table td.pro-u{background:#f2faff;padding-top:4px;padding-bottom:4px}
+  .compare-table td.pro-u .delta{justify-self:start;grid-column:2}
+}
