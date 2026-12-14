@@ -40,7 +40,7 @@ SPDX-License-Identifier: MIT
 |  | Repeatability | ± 0.1 mm | Angular accuracy target 0.1° |
 |  | Joint backlash | < ± 0.25 mm (excluding linkage joints)<br>< ± 0.3 mm (linkage joints) | As-shipped values; linkage joints are purely structural and have slightly higher backlash |
 | **Control** | Control modes | MIT mode / position mode | Motor and joint drive carried over from XHAND1 Pro |
-| **Sensing** | Tactile coverage | Fingertips (including nails), third phalanges, palm | Compared with XHAND1 Pro, second-phalanx sensing and one palm-centre sensor are removed |
+| **Sensing** | Tactile coverage | Fingertips (including nails), third (distal) phalanges, palm | Compared with XHAND1 Pro, second-phalanx sensing and one palm-centre sensor are removed |
 |  | Tactile type | 3D force sensing | XHAND1 Pro tactile architecture, with sensor positions re-arranged for this configuration |
 | **Electrical** | Supply voltage | DC 24 V – 72 V | — |
 |  | Communication | EtherCAT / RS485 | CAN FD is not offered on this configuration |
@@ -67,7 +67,7 @@ SPDX-License-Identifier: MIT
 | Thumb position | Standard | **Moved ≥ 5 mm towards the back of the hand and ≥ 5 mm along the finger-extension direction** (**≥ 5 mm**) | Better fit and comfort when the glove is worn |
 | Little-finger position | Standard | **Lowered** | Configuration closer to the human hand |
 | Phalanges | 3 on all five fingers | **Thumb 2; other four fingers 3** | 20 joints in total |
-| Tactile coverage | Full hand (fingertips, finger pads, palm) | **Fingertips (incl. nails), third phalanges, palm** | Second-phalanx sensing and one palm-centre sensor removed |
+| Tactile coverage | Full hand (fingertips, finger pads, palm) | **Fingertips (incl. nails), third (distal) phalanges, palm** | Second-phalanx sensing and one palm-centre sensor removed |
 | Maximum grasp diameter | 160 mm | **100 mm** (**−60 mm**) | Narrower grasp range for large objects |
 | Communication | EtherCAT / RS485 / CAN FD | **EtherCAT / RS485** (**−CAN FD**) | CAN FD is not offered on this configuration |
 | Weight | 0.884 kg | **0.952 kg** (**+68 g**) | Slightly heavier after structural changes |
@@ -121,7 +121,7 @@ SPDX-License-Identifier: MIT
 |  | 重复定位精度 | ± 0.1 mm | 角度精度目标 0.1° |
 |  | 单关节背隙 | < ± 0.25 mm（连杆关节除外）<br>< ± 0.3 mm（连杆关节） | 为出厂状态数值；连杆关节为纯结构件，背隙略大 |
 | **控制** | 控制模式 | MIT 模式 / 位控模式 | 电机与关节驱动沿用 XHAND1 Pro 方案 |
-| **传感系统** | 触觉覆盖 | 指尖（含指甲）、第三指节、手掌 | 相较 XHAND1 Pro 取消第二指节与掌心中心 1 块触觉 |
+| **传感系统** | 触觉覆盖 | 指尖（含指甲）、第三指节（远端）、手掌 | 相较 XHAND1 Pro 取消第二指节与掌心中心 1 块触觉 |
 |  | 触觉类型 | 三维力感知 | 沿用 XHAND1 Pro 触觉架构，点位按整手构型重新布置 |
 | **电气特性** | 供电电压 | DC 24 V ~ 72 V | — |
 |  | 通讯接口 | EtherCAT / RS485 | 本构型不提供 CANFD |
@@ -148,7 +148,7 @@ SPDX-License-Identifier: MIT
 | 拇指位置 | 标准位置 | **向手背方向、四指伸直方向各移动 ≥ 5 mm** (**≥ 5 mm**) | 佩戴手套时的贴合度与舒适度提升 |
 | 小拇指位置 | 标准位置 | **向下调整** | 构型更接近人手 |
 | 指节数量 | 五指均为 3 指节 | **拇指 2 指节，其余四指 3 指节** | 关节总数 20 |
-| 触觉覆盖 | 全掌触觉（指尖、指腹、手掌） | **指尖（含指甲）、第三指节、手掌** | 取消第二指节与掌心中心 1 块 |
+| 触觉覆盖 | 全掌触觉（指尖、指腹、手掌） | **指尖（含指甲）、第三指节（远端）、手掌** | 取消第二指节与掌心中心 1 块 |
 | 最大抓握直径 | 160 mm | **100 mm** (**−60 mm**) | 大尺寸物体的抓取范围收窄 |
 | 通讯接口 | EtherCAT / RS485 / CANFD | **EtherCAT / RS485** (**−CAN FD**) | 本构型不提供 CANFD |
 | 重量 | 0.884 kg | **0.952 kg** (**+68 g**) | 结构件调整后略有增加 |

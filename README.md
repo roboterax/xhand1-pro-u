@@ -58,7 +58,7 @@ XHAND1 Pro-U is a five-finger dexterous hand by RobotEra, derived from the XHAND
 | Dimensions (L × W × H) | 216 × 100 × 66 mm | Fingers shortened to near human-hand size |
 | Grasp diameter | 14 – 100 mm | XHAND1 Pro maximum: 160 mm |
 | Fingertip force | 15 N | Design target |
-| Tactile sensing | 3D force; fingertips (incl. nails), third phalanges, palm | Second-phalanx and palm-centre sensors removed |
+| Tactile sensing | 3D force; fingertips (incl. nails), third (distal) phalanges, palm | Second-phalanx and palm-centre sensors removed |
 | Communication | EtherCAT / RS485 | CAN FD not offered |
 | Supply voltage | DC 24 – 72 V | — |
 

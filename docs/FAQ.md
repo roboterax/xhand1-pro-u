@@ -37,7 +37,7 @@ The thumb’s position relative to the four fingers has been adjusted and one jo
 <details>
 <summary><b>4. Why is there no tactile sensing at the centre of the palm?</b></summary>
 
-During glove-based collection the centre of the palm deforms, so a tactile sensor fixed there would not give meaningful data. Tactile sensing is retained at the fingertips, distal finger segments and palm.
+During glove-based collection the centre of the palm deforms, so a tactile sensor fixed there would not give meaningful data. Tactile sensing is retained at the fingertips, the third (distal) phalanges and the palm.
 
 </details>
 
@@ -56,21 +56,22 @@ The palm has an additional lateral degree of freedom that adapts the grasp as th
 - 16 active degrees of freedom; 20 joint axes in total, including 4 coupled joints
 - Weight 0.952 kg
 - Grasp diameter 14–100 mm
-- Fingertip force 15 N (design target)
+- Thumb length 77.1 mm, index finger length 100.6 mm
+- Fingertip force 15 N (fingers pressing in a closed-fist posture)
 - Supply DC 24–72 V, 48 V nominal; ≈ 0.2 A static and ≈ 240 W peak at 48 V
 - Communication: EtherCAT and RS485 (CAN FD not enabled)
 - Repeated open/close rate > 5 Hz
-- Tactile sensing at the fingertips, distal finger segments and palm
+- Tactile sensing at the fingertips, third (distal) phalanges and palm
 - Left- and right-hand URDF and STL models
 
-All values: [Specifications](https://roboterax.github.io/xhand1-pro-u/specs.html#specs). Final values are governed by the delivered version.
+Other parameters are listed under [Specifications](https://roboterax.github.io/xhand1-pro-u/specs.html#specs).
 
 </details>
 
 <details>
 <summary><b>7. Are these figures guaranteed?</b></summary>
 
-Parameters marked in the specifications as design targets, model measurements or pending verification are governed by the delivered version, the shipping specification and the complete-unit test report. We do not commit to unverified parameters.
+The specifications listed in the previous question are confirmed, and we commit to them. For any other specification, please contact our sales or pre-sales team to confirm: [MKT@robotera.com](mailto:MKT@robotera.com).
 
 </details>
 
@@ -261,7 +262,7 @@ XHAND1 Pro-U 是 XHAND1 Pro 系列的一个变种，不是新开的产品线。�
 <details>
 <summary><b>4. 为什么去掉手掌中心的触觉？</b></summary>
 
-戴手套采集时手心区域本身在形变，固化在那里的触觉没有意义。指尖、远端指节和掌部的触觉保留。
+戴手套采集时手心区域本身在形变，固化在那里的触觉没有意义。指尖、第三指节（远端）和掌部的触觉保留。
 
 </details>
 
@@ -280,21 +281,22 @@ XHAND1 Pro-U 是 XHAND1 Pro 系列的一个变种，不是新开的产品线。�
 - 主动自由度 16，总关节轴数 20（含 4 个耦合关节）
 - 整手重量 0.952 kg
 - 抓握直径 14–100 mm
-- 指尖力 15 N（设计目标值）
+- 拇指长 77.1 mm，食指长 100.6 mm
+- 指尖力 15 N（手指握拳状态下按压）
 - 供电 DC 24–72 V，48 V 标称；48 V 下静态电流约 0.2 A、峰值约 240 W
 - 通讯支持 EtherCAT 与 RS485（CAN FD 未启用）
 - 重复开合速度大于 5 Hz
-- 触觉覆盖指尖、远端指节及掌部
+- 触觉覆盖指尖、第三指节（远端）及掌部
 - 提供左右手 URDF 与 STL 模型
 
-完整参数见 [规格参数](https://roboterax.github.io/xhand1-pro-u/specs.html#specs)，最终以交付版本为准。
+其他参数见 [规格参数](https://roboterax.github.io/xhand1-pro-u/specs.html#specs)。
 
 </details>
 
 <details>
 <summary><b>7. 这些数字都能保证吗？</b></summary>
 
-规格表里标注为设计目标、模型测量或待验证的参数，以交付版本、出货规格书及整机测试报告为准；我们不承诺未经验证的参数。
+上一题列出的规格均已确认，我们可以承诺。其他规格请联系我们的销售或售前确认：[MKT@robotera.com](mailto:MKT@robotera.com)。
 
 </details>
 
